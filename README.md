@@ -4,7 +4,7 @@ Interactive Power BI dashboard exploring country-level Olympic medal performance
 * **Dataset:** Historical Olympic Games dataset (*120 years of Olympic history: athletes and results*, sourced via Kaggle), covering Summer and Winter Games from 1896 to 2016 (`athlete_events` and `noc_regions`).
 
 ## Dashboard Preview
-![Dashboard Overview](images/overview.png)
+![Dashboard Overview](image.png)
 
 ## Key Features & Visuals
 
